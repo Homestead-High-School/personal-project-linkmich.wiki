@@ -1,9 +1,9 @@
 Welcome to the personal-project-linkmich wiki!
 
-##### Day 1: 
-##### https://www.youtube.com/watch?v=5o3fMLPY7qY Watched the first 40 seconds of the video, but mostly started the template and figured out what all I want to use | Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid https://www.youtube.com/watch?v=Kmgo00avvEw)
-##### --------------------------------------------------------------------------------------------------------------------------------------------
-##### Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid https://www.youtube.com/watch?v=Kmgo00avvEw)
+#### Day 1: 
+#### https://www.youtube.com/watch?v=5o3fMLPY7qY Watched the first 40 seconds of the video, but mostly started the template and figured out what all I want to use | Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid https://www.youtube.com/watch?v=Kmgo00avvEw)
+#### --------------------------------------------------------------------------------------------------------------------------------------------
+#### Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid https://www.youtube.com/watch?v=Kmgo00avvEw)
 --------------------------------------------------------------------------------------------------------------------------------------------
 Day 2: 
 import javax.swing.JFrame;
