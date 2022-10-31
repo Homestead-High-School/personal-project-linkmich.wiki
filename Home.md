@@ -46,3 +46,33 @@ this.setResizable(false)
 ImageIcon image = new ImageIcon(“logo.png”);
 this.setIconImage(image.getImage());
 this.getContentPane().setBackground(Color.black);
+import javax.swing.ImageIcon;
+import java.awt.Color;
+
+frame.setResizeable(false) // Makes the window not resizeable also can’t be full screened 
+//Requires a downloaded image in the folder
+ImageIcon image = new ImageIcon(“logo.png”); // Creates an image icon
+frame.setIconImage(image.getImage()); // changes the image in the top right corner
+frame.getContentPane().setBackground(Color.black); // changes background color
+
+//Have a parent class and the JFrame extends the class
+import javax.swing.JFrame;
+import javax.swing.ImageIcon;
+import java.awt.Color;
+public class MyFrame extends JFrame { 
+
+	MyFrame(){
+
+this.setSize(800,600);
+this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+this.setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);
+this.setDefaultCloseOperation(JFrame.HIDE_ON_CLOSE);
+
+this.setResizable(false) 
+ImageIcon image = new ImageIcon(“logo.png”);
+this.setIconImage(image.getImage());
+this.getContentPane().setBackground(Color.black);
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 4:
+// In Main
+MyFrame myFrame = new MyFrame();
