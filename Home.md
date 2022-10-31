@@ -3,7 +3,7 @@ Welcome to the personal-project-linkmich wiki!
 #### Day 1: 
 #### [Link](https://www.youtube.com/watch?v=5o3fMLPY7qY) Watched the first 40 seconds of the video, but mostly started the template and figured out what all I want to use | Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid [Link](https://www.youtube.com/watch?v=Kmgo00avvEw))
 #### --------------------------------------------------------------------------------------------------------------------------------------------
-#### Got a very in depth tutorial which will give me everything I need to have an intro to swing. ([this vid Link](https://www.youtube.com/watch?v=Kmgo00avvEw))
+#### Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid [Link](https://www.youtube.com/watch?v=Kmgo00avvEw))
 --------------------------------------------------------------------------------------------------------------------------------------------
 Day 2: 
 import javax.swing.JFrame;
@@ -74,5 +74,41 @@ this.setIconImage(image.getImage());
 this.getContentPane().setBackground(Color.black);
 --------------------------------------------------------------------------------------------------------------------------------------------
 Day 4:
+import java.awt.Color;
+import java.awt.Font;
+
+import javax.swing.BorderFactory;
+import javax.swing.ImageIcon;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.border.Border;
+
 // In Main
 MyFrame myFrame = new MyFrame();
+
+# //Labels
+//JLabel = a GUI display area for a string of text, an image, or both
+//First create a frame
+
+ImageIcon image = new ImageIcon("tetris.png") // Adds an image and if it's part of the file that's all that's required
+Border border = BorderFactory.createLineBorder(Color.red,3);
+JLabel label = new JLabel();
+label.setText("@Mack bozo");
+label.setIcon(image);
+label.setHorizontalTextPosition(JLabel.CENTER); // Sets the horizontal text position LEFT,CENTER,RIGHT
+label.setVerticalTextPosition(JLabel.TOP); //Sets the vertical text position to TOP, MIDDLE, BOTTOM
+label.setForeGround(Color.red); // Sets the font color
+label.setFont(new Font("MV Boli", Font.PLAIN,20); // Set the font of text, Sets the type of font (plain), sets the size
+label.setIconTextGap(-25); // Set gap of text to image
+label.setBackGround(Color.black); //set background color
+label.setOpaque(true); // Similar to setVisible (actually changes the color)
+
+
+// Both ways work
+JLabel label = new JLabel("@Mack bozo"); //Inside the () is the set text
+
+Jframe frame = new Jframe();
+frame.setDefaultCloseOperation(Jframe.EXIT_ON_CLOSE);
+frame.setSize(800,600);
+frame.setVisible(true);
+frame.add(label);
