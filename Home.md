@@ -1,7 +1,7 @@
 Welcome to the personal-project-linkmich wiki!
 
 #### Day 1: 
-#### [Link](https://www.youtube.com/watch?v=5o3fMLPY7qY) Watched the first 40 seconds of the video, but mostly started the template and figured out what all I want to use | Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid https://www.youtube.com/watch?v=Kmgo00avvEw)
+#### [Link](https://www.youtube.com/watch?v=5o3fMLPY7qY) Watched the first 40 seconds of the video, but mostly started the template and figured out what all I want to use | Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid [Link](https://www.youtube.com/watch?v=Kmgo00avvEw))
 #### --------------------------------------------------------------------------------------------------------------------------------------------
 #### Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid https://www.youtube.com/watch?v=Kmgo00avvEw)
 --------------------------------------------------------------------------------------------------------------------------------------------
