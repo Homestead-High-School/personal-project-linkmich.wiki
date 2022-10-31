@@ -1,0 +1,47 @@
+Welcome to the personal-project-linkmich wiki!
+Day 1: 
+https://www.youtube.com/watch?v=5o3fMLPY7qY Watched the first 40 seconds of the video, but mostly started the template and figured out what all I want to use | Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid https://www.youtube.com/watch?v=Kmgo00avvEw)
+--------------------------------------------------------------------------------------------------------------------------------------------
+Got a very in depth tutorial which will give me everything I need to have an intro to swing. (this vid https://www.youtube.com/watch?v=Kmgo00avvEw)
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 2: 
+import javax.swing.JFrame;
+Frames
+Creates a window that’s a (Graphical User Interface)
+
+JFrame frame = new JFrame() //Creates a frame however its not visible yet
+frame.setSize(800,600); //set’s x and y (800, 600 are tetris pixels)
+frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); //When you hit the x button it doesn’t actually close by default normally hide on close
+frame.setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE); //When you hit the x button it doesn’t do anything on close
+frame.setDefaultCloseOperation(JFrame.HIDE_ON_CLOSE); //Default, hides the window but doesn’t actually close the window
+
+frame.setTitle(“Tetris”); //Sets the title of the window
+frame.setVisible(true); //Makes the frame visible
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 3:
+import javax.swing.ImageIcon;
+import java.awt.Color;
+
+frame.setResizeable(false) // Makes the window not resizeable also can’t be full screened 
+//Requires a downloaded image in the folder
+ImageIcon image = new ImageIcon(“logo.png”); // Creates an image icon
+frame.setIconImage(image.getImage()); // changes the image in the top right corner
+frame.getContentPane().setBackground(Color.black); // changes background color
+
+//Have a parent class and the JFrame extends the class
+import javax.swing.JFrame;
+import javax.swing.ImageIcon;
+import java.awt.Color;
+public class MyFrame extends JFrame { 
+
+	MyFrame(){
+
+this.setSize(800,600);
+this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+this.setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);
+this.setDefaultCloseOperation(JFrame.HIDE_ON_CLOSE);
+
+this.setResizable(false) 
+ImageIcon image = new ImageIcon(“logo.png”);
+this.setIconImage(image.getImage());
+this.getContentPane().setBackground(Color.black);
