@@ -112,3 +112,5 @@ frame.setDefaultCloseOperation(Jframe.EXIT_ON_CLOSE);
 frame.setSize(800,600);
 frame.setVisible(true);
 frame.add(label);
+
+22:40 in video
