@@ -113,4 +113,22 @@ frame.setSize(800,600);
 frame.setVisible(true);
 frame.add(label);
 
-22:40 in video
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 5:
+import java.awt.Color;
+import java.awt.Font;
+
+import javax.swing.BorderFactory;
+import javax.swing.ImageIcon;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.border.Border;
+
+label.setBorder(border);
+label.setVerticalAlignment(JLabel.CENTER); //set vertical position of icon+text within label
+label.setHorizontalAlignment(JLabel.CENTER); //set horizontal position of icon+text within label even with moving frame size
+//label.setBounds(0, 0, 250, 250); //x, y, width, height white space outside stays in the same place even with moving frame size
+
+//frame.setLayout(null);
+frame.pack() //Sets the frame to the size of the label, but doesn't get changed with the moving frame size first add all components then do pack cuz otherwise it'll be an empty window
+
