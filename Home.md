@@ -132,3 +132,91 @@ label.setHorizontalAlignment(JLabel.CENTER); //set horizontal position of icon+t
 //frame.setLayout(null);
 frame.pack() //Sets the frame to the size of the label, but doesn't get changed with the moving frame size first add all components then do pack cuz otherwise it'll be an empty window
 
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 6:
+import java.awt.Color;
+import java.awt.Font;
+
+import javax.swing.BorderFactory;
+import javax.swing.ImageIcon;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.border.Border;
+import javax.swing.JPanel;
+
+ImageIcon icon = new ImageIcon("tetris.png");
+
+JLabel label = new JLabel();
+label.setText("Hi");
+label.setIcon(icon);
+label.setVerticalAlignment(JLabel.TOP); //Moves to the top within the container (moves to the top left of the red section)
+label.setHorizontalAlignment(JLabel.RIGHT); //Moves to the top right corner of the container (red box)
+label.setBounds(0, 0, 75, 75); //x, y, width, height
+
+# Panels
+JPanel redPanel = new Jpanel();
+redPanel.setBackground(Color.red);
+redPanel.setBounds(0, 0, 250, 250); // x, y, width, height
+redPanel.setLayout(null);
+
+JPanel bluePanel = new Jpanel();
+bluePanel.setBackground(Color.red);
+bluePanel.setBounds(250, 0, 250, 250);
+bluePanel.setLayout(null);
+
+JPanel greenPanel = new Jpanel();
+greenPanel.setBackground(Color.red);
+greenPanel.setBounds(500, 250, 250, 250);
+greenPanel.setLayout(null);
+
+JFrame frame = new JFrame();
+frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+frame.setLayout(null);
+frame.setSize(600,800);
+frame.setVisible(true);
+redPanel.add(label);
+frame.add(redPanel);
+frame.add(bluePanel);
+frame.add(greenPanel);
+
+# Buttons
+import java.awt.Color;
+import java.awt.Font;
+
+import javax.swing.BorderFactory;
+import javax.swing.ImageIcon;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.border.Border;
+import javax.swing.JPanel;
+import javax.swing.JButton;
+import java.awt.event.ActionListener;
+
+//Main
+MyFrame frame = new MyFrame();
+// Class MyFrame
+public class MyFrame extends JFrame{
+JButton button;
+public MyFrame() {
+
+Image icon = new ImageIcon("start.png");
+
+
+button = new JButton();
+button.setBounds(100, 100, 250, 100) //x, y, width, height
+button.addActionListener(e -> System.out.println("Fortnite"));
+button.setText("Start");
+button.setFocusable(false);//Gets rid of the box around the button
+button.setIcon(icon);
+button.setHorizontalTextPosition(JButton.CENTER);
+button.setVerticalTextPosition(JButton.BOTTOM);
+button.setFont(new Font("Comic sans", FONT.BOLD, 25));
+button.setIconTextGap(-15);
+
+this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+this.setLayout(null);
+this.setSize(600,800);
+this.setVisible(true);
+this.add(button);
+
+}
