@@ -220,3 +220,86 @@ this.setVisible(true);
 this.add(button);
 
 }
+--------------------------------------------------------------------------------------------------------------------------------------------
+Week 1 Reflection: 
+Biggest Roadblock: Understanding Java Swing
+
+Description: I'm using a tutorial to learn Swing and create tetris in java
+
+On track level ( 1 - 5):
+2, I thought I would begin coding the Tetris part and be done with the tutorial but I'm only about 1/4 through the tutorial
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 7: 
+import java.awt.Color;
+import java.awt.Font;
+
+import javax.swing.BorderFactory;
+import javax.swing.ImageIcon;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.border.Border;
+import javax.swing.JPanel;
+import javax.swing.JButton;
+import java.awt.event.ActionListener;
+
+JLabel label; //Outside the constructor
+
+
+//Inside the constructor {
+ImageIcon icon2 = new ImageIcon("tetris.png"); 
+label = new JLabel();
+label.setIcon(icon2);
+label.setBounds(150,250,150,150);
+label.setVisable(false);
+
+this.add(label); //adds to frame
+
+}
+
+@Override
+public void actionPerformed(ActionEvent e) {
+if(e.getSource()==button) {
+label.setVisible(true);// clicks button and the label is viable now
+}
+
+# Border Layout
+Jframe frame = new JFrame();
+frame.setDefaultCloseOperatoin(JFrame.EXIT_ON_CLOSE);
+frame.setSize(600,800);
+frame.setLayout(new BorderLayout(10,10)); // Margins are inside (width, height)
+frame.setVisible(true);
+
+Jpanel panel1 = new JPanel();
+Jpanel panel2 = new JPanel();
+Jpanel panel3 = new JPanel();
+Jpanel panel4 = new JPanel();
+Jpanel panel5 = new JPanel();
+
+panel1.setBackground(Color.red);
+panel2.setBackground(Color.green);
+panel3.setBackground(Color.yellow);
+panel4.setBackground(Color.magenta);
+panel5.setBackground(Color.blue);
+
+panel1.setPreferredSize(new Dimension(100,50)); //(width, height)
+panel2.setPreferredSize(new Dimension(50,100));
+panel3.setPreferredSize(new Dimension(50,100));
+panel4.setPreferredSize(new Dimension(100,100));
+panel5.setPreferredSize(new Dimension(100,100));
+
+frame.add(panel1,BorderLayout.NORTH);
+frame.add(panel2,BorderLayout.WEST);
+frame.add(panel3,BorderLayout.EAST);
+frame.add(panel4,BorderLayout.SOUTH);
+frame.add(panel5,BorderLayout.CENTER);
+
+#Flow Layout
+
+JFrame frame = new JFrame();
+frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+frame.setSize(600,800);
+frame.setLayout(new FlowLayout());
+frame.add(new JButton("1");
+frame.add(new JButton("1");
+frame.setVisible(true);
