@@ -299,7 +299,35 @@ frame.add(panel5,BorderLayout.CENTER);
 JFrame frame = new JFrame();
 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 frame.setSize(600,800);
-frame.setLayout(new FlowLayout());
-frame.add(new JButton("1");
-frame.add(new JButton("1");
+frame.setLayout(new FlowLayout(FLowLayout.LEADING,10,10));
+frame.add(new JButton("1"));
+frame.add(new JButton("2"));
+frame.add(new JButton("3"));
+frame.add(new JButton("4"));
+frame.add(new JButton("5"));
+frame.add(new JButton("6"));
+frame.add(new JButton("7"));
+frame.add(new JButton("8"));
+frame.add(new JButton("9"));
 frame.setVisible(true);
+
+#Grid Layout
+import java.awt.GridLayout
+
+JFrame frame = new JFrame();
+frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+frame.setSize(600,800);
+frame.setLayout(new GridLayout(3,3,0,0));// (rows,cols,HorzSpacing,VertSpacing)
+frame.add(new JButton("1"));
+frame.add(new JButton("2"));
+frame.add(new JButton("3"));
+frame.add(new JButton("4"));
+frame.add(new JButton("5"));
+frame.add(new JButton("6"));
+frame.add(new JButton("7"));
+frame.add(new JButton("8"));
+frame.add(new JButton("9"));
+
+frame.setVisible(true);
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 8: Start at 1:19:45
