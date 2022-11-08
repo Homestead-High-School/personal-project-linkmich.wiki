@@ -330,4 +330,5 @@ frame.add(new JButton("9"));
 
 frame.setVisible(true);
 --------------------------------------------------------------------------------------------------------------------------------------------
-Day 8: Start at 1:19:45
+Day 8: 
+Started with action listeners to move items around, need to resize image to make it more visible
