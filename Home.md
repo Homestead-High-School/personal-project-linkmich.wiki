@@ -335,3 +335,7 @@ Started with action listeners to move items around, need to resize image to make
 Start on MouseListener tomorrow 3:34:01
 --------------------------------------------------------------------------------------------------------------------------------------------
 Day 9:
+Tomorrow start on 2D Graphics and 2D Animations 4:11:38
+Did MouseListener today hopefully use it to create a start screen
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 10:
