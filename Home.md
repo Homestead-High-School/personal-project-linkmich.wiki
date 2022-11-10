@@ -339,3 +339,5 @@ Tomorrow start on 2D Graphics and 2D Animations 4:11:38
 Did MouseListener today hopefully use it to create a start screen
 --------------------------------------------------------------------------------------------------------------------------------------------
 Day 10:
+Started 2D Graphics worked through errors with imports and not proper overrides
+Start vid at 4:19:07 tomorrow
