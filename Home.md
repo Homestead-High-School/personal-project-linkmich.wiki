@@ -349,3 +349,9 @@ Start vid at 4:24:07 tomorrow
 Day 12:
 Created a full image (Cloud, Grass, Sun, Sky, Person) started to make the person move (error with timer)
 Start vid at 4:40:27 tomorrow
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 13:
+Created a full image (Cloud, Grass, Sun, Sky, Person) started to make the person move he moves inside the grass part
+Finished vid, going to make a flower method and tree method tomorrow maybe work on the guy moving based on arrow keys or wasd.
+
+
