@@ -353,5 +353,9 @@ Start vid at 4:40:27 tomorrow
 Day 13:
 Created a full image (Cloud, Grass, Sun, Sky, Person) started to make the person move he moves inside the grass part
 Finished vid, going to make a flower method and tree method tomorrow maybe work on the guy moving based on arrow keys or wasd.
-
+--------------------------------------------------------------------------------------------------------------------------------------------
+Day 14:
+Created a bird() which moves up and down
+Tomorrow will work on prezzi
+ 
 
